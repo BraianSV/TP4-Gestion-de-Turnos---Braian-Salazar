@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Turnos</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <h1>Gestión de Turnos</h1>
+
+    <div class="contenedor">
+
+        <!-- LADO IZQUIERDO -->
+        <div class="lado-izquierdo">
+
+            <section id="seccion-anotar" class="panel">
+                <h2>Anotarse</h2>
+
+                <input 
+                    type="text"
+                    id="nombre"
+                    placeholder="Ingrese nombre"
+                >
+
+                <button class="boton" id="anotar">
+                    Anotar
+                </button>
+
+                <button class="boton" id="pausa">
+                    Pausar Entrada
+                </button>
+            </section>
+
+            <section id="seccion-atender" class="panel">
+                <h2>Atender</h2>
+
+                <button class="boton" id="atender">
+                    Atender Siguiente
+                </button>
+            </section>
+
+            <section id="seccion-reset" class="panel">
+                <h2>Fin del día</h2>
+
+                <button class="boton" id="resetear">
+                    Reiniciar el Día
+                </button>
+            </section>
+
+        </div>
+
+        <!-- LADO DERECHO -->
+        <div class="lado-derecho">
+
+            <section id="seccion-lista" class="panel">
+
+                <h2>Pantalla de Turnos</h2>
+
+                <!-- TURNO ACTUAL -->
+                <div id="turno-actual">
+                    <p>Atendiendo:</p>
+                    <div id="visor">---</div>
+                </div>
+
+                <!-- CONTADOR -->
+                <div id="contador">
+                    Personas en espera: 0
+                </div>
+
+                <!-- LISTA -->
+                <ul id="lista"></ul>
+
+            </section>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
